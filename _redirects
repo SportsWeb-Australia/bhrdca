@@ -1,5 +1,9 @@
 # Legacy Wix URLs -> new pages (preserve SEO). Cloudflare Pages auto-serves clean
 # URLs and 301s *.html -> clean, so only remapped/renamed paths are listed here.
+
+# Superseded document versions -> current version (keeps old bookmarks/links working).
+/documents/bhrdca-extreme-conditions-policy-oct2026.pdf   /documents/bhrdca-extreme-conditions-policy-dec2026.pdf   301
+
 /rules-regulations            /rules            301
 /photo-gallery                /photos           301
 /childsafety                  /child-safety     301

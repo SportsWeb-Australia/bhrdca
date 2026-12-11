@@ -61,6 +61,114 @@
   <div class="section-block"><div id="m-rep"></div></div>
 </div>
 
+<!-- ===== 2026/27 Junior Rep teams (cards) ===== -->
+<style>
+  .rep-teams{margin-top:4px}
+  .rep-teams .rep-intro{color:var(--navy);font-size:21px;font-weight:600;line-height:1.45;margin:0 0 28px;max-width:60ch}
+  .rep-teams .rep-intro strong{color:var(--gold-deep)}
+  @media(max-width:600px){.rep-teams .rep-intro{font-size:18px}}
+  .rep-age{display:flex;align-items:center;gap:12px;margin:34px 0 16px;color:var(--navy)}
+  .rep-age:first-of-type{margin-top:6px}
+  .rep-age .rep-age-badge{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:.03em;background:var(--navy);color:#fff;padding:3px 14px;border-radius:999px;line-height:1.35}
+  .rep-age h3{margin:0;font-size:19px;font-weight:700}
+  .rep-age .rep-age-rule{flex:1;height:1px;background:var(--border)}
+  .rep-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+  .rep-grid.one{grid-template-columns:minmax(320px,540px)}
+  .rteam{background:var(--card);border:1px solid var(--border);border-top:4px solid var(--gold);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+  .rteam-head{padding:18px 20px 14px;background:linear-gradient(135deg,var(--navy),var(--navy2))}
+  .rteam-head .rteam-shieldtag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);margin-bottom:3px}
+  .rteam-head h4{margin:0;color:#fff;font-size:20px;line-height:1.2}
+  .rteam-staff{display:flex;flex-wrap:wrap;gap:8px 20px;padding:14px 20px;border-bottom:1px solid var(--border);font-size:13px;color:var(--text)}
+  .rteam-staff .lbl{color:var(--muted)}
+  .rteam-staff b{color:var(--navy)}
+  .rteam-staff i{color:var(--gold-deep);margin-right:5px}
+  .rteam-players{list-style:none;margin:0;padding:10px 20px 6px;flex:1}
+  .rteam-players li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:7px 0;border-bottom:1px solid rgba(0,0,0,.05);font-size:14px}
+  .rteam-players li:last-child{border-bottom:none}
+  .rteam-players .pn{color:var(--text);font-weight:500}
+  .rteam-players .pc{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+  .rteam-match{display:flex;align-items:flex-start;gap:8px;padding:13px 20px;background:var(--bg2);color:var(--text);font-size:12.5px;line-height:1.5}
+  .rteam-match i{color:var(--gold-deep);margin-top:1px}
+  .rteam-match .lbl{color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.04em;font-size:11px;margin-right:4px}
+  @media(max-width:480px){
+    .rteam-players li{flex-direction:column;gap:1px}
+    .rteam-players .pc{text-align:left}
+    .rep-age{flex-wrap:wrap}
+  }
+</style>
+
+<div class="page-wrap wide">
+  <div class="section-block">
+    <div class="rep-teams" id="rep-teams">
+      <p class="rep-intro"><strong>Congratulations</strong> to the players, coaches and managers selected to represent the BHRDCA in 2026/27. Squads are listed by age group below.</p>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var REP = [
+    { age:"U12", label:"Under 12", practice:"6 December 2025 · 10:00am · Venue TBA",
+      teams:[
+        { shield:"Keith Mitchell Shield", coach:"Raph Cramb", manager:"Glenn Coyle",
+          players:[["Ben Burgdorf","Mitcham CC"],["Jake Coyle","Nunawading CC"],["Lachlan Coyle","Nunawading CC"],["Aneesh Kosgodage","Glen Waverley Hawks CC"],["Oliver Mens","Templestowe CC"],["Vinuk Dasanayke","Glen Waverley Hawks CC"],["Oliver Niven","Vermont South CC"],["Oliver Nurse","Nunawading CC"],["Jagger Parsons","Mitcham CC"],["Vishnu Suchin","Mitcham CC"],["Hamish Tymms","Nunawading CC"],["Benji Young","East Box Hill CC"]] },
+        { shield:"Phil Arnold Shield", coach:"Shevan Kohombanwickremage", manager:"Asaad Qureshi",
+          players:[["Campbell Altube","Nunawading CC"],["Ahad Cheema","Glen Waverley Hawks CC"],["Zachary Chin","Blackburn CC"],["Neil Chowkidar","Glen Waverley Hawks CC"],["Jimmy Jackson","Heathmont CC"],["Jamie Merrigan","Laburnum CC"],["Aydin Qureshi","East Doncaster CC"],["Aprameya Ravi Nandan","Glen Waverley Hawks CC"],["Devansh Singhal","Glen Waverley Hawks CC"],["Nicklaus Soetarso","St Davids CC"],["Daniel Visser","Doncaster CC"],["Liam Wootten","Laburnum CC"]] }
+      ] },
+    { age:"U13", label:"Under 13", practice:"6 December 2025 · 1:00–5:00pm · Venue TBA",
+      teams:[
+        { shield:"Des Nolan Cup", coach:"James Hammerton", manager:"Michael Forer",
+          players:[["Harry Adams","Blackburn CC"],["Sachin Arvind","Mitcham CC"],["Muhammad Ayaan Bilal","Nunawading CC"],["Thomas Doig","Glen Waverley Hawks CC"],["Liam Forer","Blackburn CC"],["Almeer Karovaliya","Heathmont CC"],["Shamoil Mohib","Kerrimuir CC"],["Shrey Patel","Glen Waverley Hawks CC"],["Ved Saligrama","Mitcham CC"],["Pranay Sharma","Mitcham CC"],["Aiden Suraweera","Glen Waverley Hawks CC"],["Givan Samaraweera","Heathmont CC"]] },
+        { shield:"Mark Keating Shield", coach:"Tarkyn Crooks", manager:"TBA",
+          players:[["Senul Aluthwala","Knox City CC"],["Reyansh Antil","Koonung Heights CC"],["Sahas Baduraliya","Glen Waverley Hawks CC"],["Lachlan Dwyer","Koonung Heights CC"],["Hamish Hauserman","Laburnum CC"],["Bineth Joma Handige","Knox City CC"],["Joss Kane","Koonung Heights CC"],["Kayaan Kaushik","Blackburn South"],["Johnny Kogios","Koonung Heights CC"],["Lachlan Taylor","Doncaster CC"],["Robert Welch","East Doncaster CC"],["Benjamin Wright","Laburnum CC"]] }
+      ] },
+    { age:"U14", label:"Under 14", practice:"6 December 2025 · 1:00–5:00pm · Venue TBA",
+      teams:[
+        { shield:"Russell Allen Shield", coach:"Oliver Davidson", manager:"Rob Nurse",
+          players:[["Oliver Bradley","St Davids CC"],["Lachlan Hanson","Mitcham CC"],["Nakul Kale","Glen Waverley Hawks CC"],["Joshua Natsis","St Davids CC"],["Daniel Nurse","Nunawading CC"],["James O'Regan","Mitcham CC"],["Aariz Qureshi","East Doncaster CC"],["Cooper Rio","Heathmont CC"],["Lachlan Smith","Nunawading CC"],["Advik Tyagi","Mitcham CC"],["Howie Tucker","Heathmont CC"],["Ruhaan Upadhye","St Andrews CC"]] }
+      ] },
+    { age:"U16", label:"Under 16", practice:"15 November 2025 · 1:00–6:00pm · Nunawading CC — 138 Mahoneys Rd, Forest Hill",
+      teams:[
+        { shield:"Keith Mackay Shield", coach:"Joshua Richardson", manager:"TBA",
+          players:[["Jayden Balaji","Doncaster CC"],["Sarang Chavali","Mitcham CC"],["Marcus Christensen","Koonung Heights CC"],["William Dickins","Mitcham CC"],["Devin Ekanayake","Heathmont CC"],["Mihein Ganeaarachchi","Nunawading CC"],["James Geason","Blackburn CC"],["Guiliano Gerronazzo","Koonung Heights CC"],["Austin Goulding","Mitcham CC"],["Harsha Mendu","Glen Waverley Hawks CC"],["Biyon Mulleriyawa","Glen Waverley Hawks CC"],["Cooper Oliver","Koonung Heights CC"]] }
+      ] },
+    { age:"U17", label:"Under 17", practice:"",
+      teams:[
+        { shield:"Jim Beitzel Shield", coach:"Ethan Jekot", manager:"Mal Jayakoby",
+          players:[["Thomas Christensen","Koonung Heights CC"],["Charlie Hannebery","Koonung Heights CC"],["Luke Hall","Koonung Heights CC"],["Kevan Jayakody","Nunawading CC"],["Mitchell Murray","Nunawading CC"],["Oliver Murray","Nunawading CC"],["Josh Murray","Kerrimuir CC"],["Oscar Newey","Kerrimuir CC"],["Thomas Stone","Blackburn CC"],["Nick Tuli","Koonung Heights CC"],["Alexander Tsafkopoulos","Doncaster CC"],["Coby Verheyen","Blackburn CC"]] }
+      ] },
+    { age:"U12", label:"Under 12 Girls", tag:"U12 Girls Rep", practice:"",
+      teams:[
+        { shield:"Claudia Fatone Shield", coach:"Clementine Whittley", manager:"Kirrily Morse & Dilini Cantlon",
+          players:[["Aaniya Choudhary","East Doncaster CC"],["Mia Cantlon","Mulgrave Wheelers Hill CC"],["Liana de Silva","Heathmont CC"],["Sienna de Silva","Heathmont CC"],["Dinuki Koththigoda","Nunawading CC"],["Olivia Mithen","Nunawading CC"],["Eloise Morse","Mitcham CC"],["Ella Sindrey","Heathmont CC"],["Isabella Smith","Nunawading CC"],["Lydia Smith","Nunawading CC"],["Apeksha Kumari","Blackburn South CC"]] }
+      ] },
+    { age:"U14", label:"Under 14 Girls", tag:"U14 Girls Rep", practice:"",
+      teams:[
+        { shield:"Julie Savage Shield", coach:"Lily Osborne", manager:"Cameron Torpy",
+          players:[["Sophie Agnew","Nunawading CC"],["Caia Bungey","Glen Waverley Hawks"],["Shenaya De Mel","Knox City Cricket"],["Elin Jackson","Nunawading CC"],["Aaliyah Jindal","Mitcham CC"],["Eliza Pandeli","Templestowe CC"],["Zoe Poulter","Heathmont CC"],["Swara Sawant","Heathmont CC"],["Amber Torpy","Nunawading CC"],["Matilda Young","East Box Hill CC"],["Penny Loveridge","Nunawading CC"],["Reesha Pillai","Templestowe CC"]] }
+      ] }
+  ];
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  var root = document.getElementById("rep-teams");
+  if (!root) return;
+  var html = "";
+  REP.forEach(function(g){
+    html += '<div class="rep-age"><span class="rep-age-badge">'+esc(g.age)+'</span><h3>'+esc(g.label)+' Representative Teams</h3><span class="rep-age-rule"></span></div>';
+    html += '<div class="rep-grid'+(g.teams.length===1?' one':'')+'">';
+    g.teams.forEach(function(t){
+      html += '<article class="rteam"><div class="rteam-head"><span class="rteam-shieldtag">'+esc(g.tag || (g.age+" Rep"))+'</span><h4>'+esc(t.shield)+'</h4></div>';
+      html += '<div class="rteam-staff"><span><i class="ti ti-whistle"></i><span class="lbl">Coach</span> <b>'+esc(t.coach)+'</b></span><span><i class="ti ti-clipboard-text"></i><span class="lbl">'+(/[&/,]| and /.test(t.manager)?'Managers':'Manager')+'</span> <b>'+esc(t.manager)+'</b></span></div>';
+      html += '<ul class="rteam-players">';
+      t.players.forEach(function(p){ html += '<li><span class="pn">'+esc(p[0])+'</span><span class="pc">'+esc(p[1])+'</span></li>'; });
+      html += '</ul>';
+      if (g.practice) html += '<div class="rteam-match"><i class="ti ti-calendar-event"></i><div><span class="lbl">Practice match</span>'+esc(g.practice)+'</div></div>';
+      html += '</article>';
+    });
+    html += '</div>';
+  });
+  root.insertAdjacentHTML("beforeend", html);
+})();
+</script>
+
 <div data-bhrdca="sponsor-carousel"></div>
 <div data-bhrdca="footer"></div>
 <script src="/site-data.js"></script>

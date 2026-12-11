@@ -7,3 +7,12 @@
   Cache-Control: public, max-age=0, must-revalidate
 /*.js
   Cache-Control: public, max-age=0, must-revalidate
+
+# Unlisted sponsorship payment page: reinforce the in-page noindex with an
+# HTTP response header so the directive is present in the initial server
+# response (both the clean URL and the .html form). This page is direct-link
+# only — kept out of search, nav and the sitemap.
+/sponsorship-payment
+  X-Robots-Tag: noindex, nofollow
+/sponsorship-payment.html
+  X-Robots-Tag: noindex, nofollow

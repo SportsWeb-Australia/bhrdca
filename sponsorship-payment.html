@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Sponsorship Payment — BHRDCA</title>
+<!-- UNLISTED PAGE: direct-link only. Kept out of search, site nav, sitemap and
+     internal links on purpose. noindex is reinforced by an X-Robots-Tag header
+     in /_headers. Do NOT add this page to nav, footer, sitemap or any menu. -->
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<link rel="stylesheet" href="/_shared.css">
+<link rel="stylesheet" href="/_pages.css">
+<script src="/bhrdca-components.js"></script>
+<meta name="theme-color" content="#0a2242">
+<link rel="apple-touch-icon" href="/icon-192.png">
+
+<style>
+  /* ---- Sponsorship payment (scoped to this page) ---- */
+  .spon-wrap{max-width:720px;margin:0 auto}
+  .spon-intro{color:var(--text);font-size:16px;line-height:1.75;margin:0 0 26px}
+  .spon-intro strong{color:var(--navy)}
+
+  .spon-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+  .spon-card-top{background:linear-gradient(135deg,var(--navy),var(--navy3));color:#fff;padding:30px 30px 26px;position:relative}
+  .spon-card-top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--gold)}
+  .spon-card-top .eyebrow{color:var(--gold);font-weight:700;font-size:12px;letter-spacing:.09em;text-transform:uppercase;margin:0 0 10px}
+  .spon-range{font-family:'Bebas Neue',sans-serif;font-size:clamp(44px,8vw,64px);line-height:.95;letter-spacing:.01em}
+  .spon-range small{font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;letter-spacing:.02em;opacity:.85;display:inline-block;margin-left:6px;vertical-align:middle}
+  .spon-range-note{margin:12px 0 0;font-size:14px;line-height:1.6;color:rgba(255,255,255,.82);max-width:46ch}
+
+  .spon-card-body{padding:26px 30px 30px}
+  .spon-cta{width:100%;justify-content:center;font-size:17px;padding:16px 24px;gap:10px}
+  .spon-cta i{font-size:19px}
+  .spon-cta.is-inactive{opacity:.55;cursor:not-allowed}
+
+  .spon-points{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px}
+  .spon-points li{display:flex;align-items:flex-start;gap:11px;font-size:14.5px;color:var(--text);line-height:1.55}
+  .spon-points i{color:var(--gold-deep);font-size:18px;margin-top:1px;flex:none}
+
+  .spon-outrange{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:var(--rsm);padding:16px 18px;margin:22px 0 0;font-size:14px;line-height:1.6;color:var(--text);box-shadow:var(--shadow)}
+  .spon-outrange a{color:var(--navy);font-weight:600}
+
+  .spon-secure{display:flex;align-items:center;gap:8px;justify-content:center;margin-top:24px;color:var(--muted);font-size:13px;text-align:center}
+  .spon-secure i{color:var(--gold-deep)}
+
+  .spon-closing{text-align:center;color:var(--navy);font-size:18px;font-weight:600;line-height:1.5;margin:34px auto 0;max-width:40ch}
+  .spon-powered{text-align:center;color:var(--muted);font-size:12px;letter-spacing:.04em;margin:26px 0 0}
+
+  .spon-toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;padding:13px 20px;border-radius:var(--rsm);box-shadow:var(--shadow2);font-size:14px;max-width:min(92vw,460px);text-align:center;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:9999}
+  .spon-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  @media(max-width:560px){
+    .spon-card-top{padding:26px 22px 22px}
+    .spon-card-body{padding:22px 22px 26px}
+  }
+</style>
+</head>
+<body data-page="sponsorship-payment">
+
+<div data-bhrdca="masthead"></div>
+<div data-bhrdca="ticker"></div>
+
+<header class="page-hero">
+  <div class="page-hero-inner">
+    <div class="crumb"><a href="/">Home</a> <i class="ti ti-chevron-right"></i> Sponsorship Payment</div>
+    <div class="eyebrow">Supporting our clubs. Supporting community cricket.</div>
+    <h1>Sponsorship Payment</h1>
+    <p class="page-sub">Pay your agreed sponsorship amount to the BHRDCA securely online. Payments are handled by Stripe — the BHRDCA never sees your card details.</p>
+  </div>
+</header>
+
+<div class="page-wrap">
+  <div class="section-block">
+    <div class="spon-wrap">
+
+      <p class="spon-intro">
+        Thank you for supporting the Box Hill Reporter District Cricket Association.
+        Our sponsorship partners play an important role in the continued growth and
+        development of community cricket. We've made it easy for you to pay your
+        <strong>agreed sponsorship amount</strong> through our secure online payment facility.
+      </p>
+
+      <div class="spon-card">
+        <div class="spon-card-top">
+          <p class="eyebrow">Payment range</p>
+          <div class="spon-range">$100&ndash;$10,000<small>AUD</small></div>
+          <p class="spon-range-note">Enter your agreed sponsorship amount when proceeding to our secure payment facility.</p>
+        </div>
+
+        <div class="spon-card-body">
+          <a class="btn btn-navy spon-cta is-inactive" id="spon-pay" role="button">
+            <i class="ti ti-lock"></i> Pay Sponsorship Securely
+          </a>
+
+          <ul class="spon-points">
+            <li><i class="ti ti-shield-check"></i> Secure payments processed by Stripe.</li>
+            <li><i class="ti ti-mail-check"></i> Automatic payment receipt by email.</li>
+            <li><i class="ti ti-receipt-off"></i> No GST charged.</li>
+            <li><i class="ti ti-coin"></i> One-off sponsorship payments.</li>
+          </ul>
+
+          <div class="spon-outrange">
+            For payments outside the available range, please contact the BHRDCA treasurer at
+            <a href="mailto:bhrdca.treasurer@gmail.com">bhrdca.treasurer@gmail.com</a>.
+          </div>
+        </div>
+      </div>
+
+      <div class="spon-secure">
+        <i class="ti ti-lock"></i> Secure payment via Stripe · Visa, Mastercard &amp; more
+      </div>
+
+      <p class="spon-closing">Thank you for investing in the future of community cricket.</p>
+
+      <p class="spon-powered">Powered by SportsWeb SponsorPay</p>
+
+    </div>
+  </div>
+</div>
+
+<div data-bhrdca="footer"></div>
+
+<script src="/store-links.js"></script>
+<script>
+/* Wire the Pay button to the Stripe Payment Link held in org config
+   (window.SPONSORSHIP_PAY_LINK, from store-links.js). If it's blank the button
+   stays visible but shows a "not live yet" toast instead of navigating — the
+   page never breaks. The link is NOT hardcoded here. */
+(function () {
+  var toastEl = null, toastTimer = null;
+  function toast(msg) {
+    if (!toastEl) { toastEl = document.createElement("div"); toastEl.className = "spon-toast"; toastEl.setAttribute("role", "status"); document.body.appendChild(toastEl); }
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 3800);
+  }
+  var btn = document.getElementById("spon-pay");
+  var url = (window.SPONSORSHIP_PAY_LINK || "").toString().trim();
+  if (url) {
+    btn.href = url;
+    btn.classList.remove("is-inactive");
+  } else {
+    btn.classList.add("is-inactive");
+    btn.setAttribute("aria-disabled", "true");
+    btn.addEventListener("click", function (e) {
+      e.preventDefault();
+      toast("Online sponsorship payments aren't live yet — please contact the BHRDCA treasurer to arrange payment.");
+    });
+  }
+})();
+</script>
+</body>
+</html>

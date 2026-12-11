@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Rep Store — BHRDCA</title>
+<!-- HIDDEN PAGE: kept out of search + site nav while under test. -->
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
+<link rel="stylesheet" href="/_shared.css">
+<link rel="stylesheet" href="/_pages.css">
+<script src="/bhrdca-components.js"></script>
+<meta name="theme-color" content="#0a2242">
+<link rel="apple-touch-icon" href="/icon-192.png">
+
+<style>
+  /* ---- Rep store: product grid (scoped to this page) ---- */
+  .store-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:8px}
+  .pcard{background:var(--card);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+  .pcard:hover{transform:translateY(-3px);box-shadow:var(--shadow2)}
+  .pcard-media{position:relative;aspect-ratio:16/10;background:linear-gradient(135deg,var(--navy),var(--navy3));overflow:hidden}
+  .pcard-media img{width:100%;height:100%;object-fit:cover;display:block}
+  .pcard-tag{position:absolute;top:12px;left:12px;background:var(--gold);color:var(--ink-gold);font-weight:700;font-size:11px;letter-spacing:.04em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+  .pcard-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .pcard-body h3{margin:0;font-size:20px;color:var(--navy);line-height:1.2}
+  .pcard-price{font-family:'Bebas Neue',sans-serif;font-size:38px;line-height:1;color:var(--navy);letter-spacing:.01em}
+  .pcard-price small{font-family:'DM Sans',sans-serif;font-size:13px;font-weight:600;color:var(--muted);letter-spacing:0}
+  .pcard-note{font-size:13px;color:var(--muted);margin:2px 0 14px}
+  .pcard-btn{margin-top:auto;justify-content:center;width:100%}
+  .store-buy.is-inactive{opacity:.55;cursor:not-allowed}
+  /* what-you-need panel */
+  .store-need{background:var(--card);border:1px solid var(--border);border-left:4px solid var(--gold);border-radius:var(--rsm);padding:18px 20px;margin:0 0 26px;box-shadow:var(--shadow)}
+  .store-need h2{margin:0 0 6px;font-size:16px;color:var(--navy)}
+  .store-need ul{margin:8px 0 0;padding-left:20px;color:var(--text);font-size:14px;line-height:1.7}
+  .store-need .sub{font-size:13px;color:var(--muted);margin-top:10px}
+  .store-secure{display:flex;align-items:center;gap:8px;justify-content:center;margin-top:22px;color:var(--muted);font-size:13px}
+  .store-secure i{color:var(--gold-deep)}
+  /* toast for not-live-yet */
+  .store-toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;padding:13px 20px;border-radius:var(--rsm);box-shadow:var(--shadow2);font-size:14px;max-width:min(92vw,460px);text-align:center;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:9999}
+  .store-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body data-page="store">
+
+<div data-bhrdca="masthead"></div>
+<div data-bhrdca="ticker"></div>
+
+<header class="page-hero">
+  <div class="page-hero-inner">
+    <div class="crumb"><a href="/">Home</a> <i class="ti ti-chevron-right"></i> Representative · Rep Store</div>
+    <div class="eyebrow">Representative cricket</div>
+    <h1>BHRDCA Rep Store</h1>
+    <p class="page-sub">Pay your representative affiliation fee securely online. Payments are handled by Stripe — the BHRDCA never sees your card details.</p>
+  </div>
+</header>
+
+<div class="page-wrap">
+  <div class="section-block">
+
+    <div class="store-need">
+      <h2><i class="ti ti-info-circle"></i> Before you pay — have these ready</h2>
+      <ul>
+        <li><strong>The player's full name</strong> — enter this as the <em>Name</em> at checkout.</li>
+        <li><strong>The player's team</strong> — choose it from the dropdown at checkout.</li>
+        <li><strong>Parent / guardian name, email &amp; mobile</strong> — for the receipt and any contact about the cap presentation.</li>
+      </ul>
+      <p class="sub">Paying for more than one child? Please complete a separate checkout for each player — it keeps every registration clean and correctly recorded.</p>
+    </div>
+
+    <div class="store-grid">
+
+      <article class="pcard">
+        <div class="pcard-media">
+          <span class="pcard-tag">Rep Affiliation</span>
+          <img src="/sections/rep-fee-female.webp" alt="BHRDCA U17 Mel Jones Shield girls representative team" loading="lazy"
+               onerror="this.style.display='none'">
+        </div>
+        <div class="pcard-body">
+          <h3>Rep Affiliation Fee — Female</h3>
+          <div class="pcard-price">$185<small> AUD</small></div>
+          <p class="pcard-note">Season affiliation fee for a female representative player. Includes card transaction fees.</p>
+          <a class="btn btn-navy store-buy pcard-btn is-inactive" data-store-id="rep-female" role="button">
+            <i class="ti ti-lock"></i> Pay online
+          </a>
+        </div>
+      </article>
+
+      <article class="pcard">
+        <div class="pcard-media">
+          <span class="pcard-tag">Rep Affiliation</span>
+          <img src="/sections/rep-fee-male.webp" alt="BHRDCA U16 Keith MacKay Cup boys representative team" loading="lazy"
+               onerror="this.style.display='none'">
+        </div>
+        <div class="pcard-body">
+          <h3>Rep Affiliation Fee — Male</h3>
+          <div class="pcard-price">$225<small> AUD</small></div>
+          <p class="pcard-note">Season affiliation fee for a male representative player. Includes card transaction fees.</p>
+          <a class="btn btn-navy store-buy pcard-btn is-inactive" data-store-id="rep-male" role="button">
+            <i class="ti ti-lock"></i> Pay online
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="store-secure">
+      <i class="ti ti-shield-check"></i> Secure payment via Stripe · Visa, Mastercard &amp; more
+    </div>
+
+  </div>
+</div>
+
+<div data-bhrdca="footer"></div>
+
+<script src="/store-links.js"></script>
+<script>
+/* Wire each Pay button to its Stripe Payment Link (window.STORE_LINKS, from
+   store-links.js). Until a link is added, the button stays visible but shows a
+   "not live yet" toast instead of navigating — the page never breaks. */
+(function () {
+  var toastEl = null, toastTimer = null;
+  function toast(msg) {
+    if (!toastEl) { toastEl = document.createElement("div"); toastEl.className = "store-toast"; toastEl.setAttribute("role", "status"); document.body.appendChild(toastEl); }
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 3800);
+  }
+  var links = window.STORE_LINKS || {};
+  document.querySelectorAll(".store-buy[data-store-id]").forEach(function (btn) {
+    var id = btn.getAttribute("data-store-id");
+    var url = links[id] && String(links[id]).trim();
+    if (url) {
+      btn.href = url; btn.target = "_blank"; btn.rel = "noopener";
+      btn.classList.remove("is-inactive");
+    } else {
+      btn.removeAttribute("href");
+      btn.classList.add("is-inactive");
+      btn.setAttribute("aria-disabled", "true");
+      btn.addEventListener("click", function (e) {
+        e.preventDefault();
+        toast("Online payments for this item aren't live yet — please check back shortly, or contact the BHRDCA to arrange payment.");
+      });
+    }
+  });
+})();
+</script>
+</body>
+</html>

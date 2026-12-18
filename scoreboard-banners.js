@@ -22,5 +22,5 @@ window.BHRDCA_SCOREBOARD_BANNERS = [
   { title: "Find a Club Near You", sub: "29 clubs across Melbourne's east — Juniors to Veterans", cta: "Browse clubs",
     url: "/clubs" },
   { title: "Advertise Here", sub: "Put your brand in front of 3,500+ players & families — partner with the Association", cta: "Enquire now",
-    url: "mailto:bhrdca.media@gmail.com?subject=Advertising%20%26%20Sponsorship%20Enquiry%20-%20BHRDCA" }
+    url: "mailto:jo@fieldofview.com.au?subject=Advertising%20%26%20Sponsorship%20Enquiry%20-%20BHRDCA" }
 ];

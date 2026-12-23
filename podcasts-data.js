@@ -20,7 +20,10 @@ window.BHRDCA_PODCASTS = {
   host: "Hosted by Paul Hooper, live on 3WBC 94.1FM.",
 
   episodes: [
+    { title: "Episode 12 — 2026/27", date: "Dec 2026", url: "https://open.spotify.com/episode/2gIjXl6MjbC11rwN87tefd" },
+    { title: "Episode 11 — 2026/27", date: "Dec 2026", url: "https://open.spotify.com/episode/6ICYmuKUuneUDPWsx2jn0c" },
     { title: "Episode 10 — 2026/27", date: "Dec 2026", url: "https://open.spotify.com/episode/4jmRqQlzYgAeUG3jCD3Aq8" },
+    { title: "Episode 9 — 2026/27", date: "Dec 2026", url: "https://open.spotify.com/episode/1mSr6iuOp7bZwOWfxlVMSZ" },
     { title: "Episode 6 — 2026/27", date: "Nov 2026", url: "https://rss.com/podcasts/the-cordon/3286355/" },
     { title: "Episode 5 — 2026/27", date: "Nov 2026", url: "https://open.spotify.com/episode/0HtdC7oLhbLqqa9UobIIpB" },
     { title: "Episode 4 — 2026/27", date: "Oct 2026", url: "https://open.spotify.com/episode/6usjsyEBpXrOLQHNwoJhh9" },
